@@ -7,7 +7,11 @@ import net.minecraftforge.fml.common.event.FMLInitializationEvent;
 import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
 import org.apache.logging.log4j.Logger;
 
-@Mod(modid = Gustavomod.MODID, name = Gustavomod.NAME, version = Gustavomod.VERSION)
+@Mod(
+        modid = Gustavomod.MODID,
+        name = Gustavomod.NAME,
+        version = Gustavomod.VERSION
+)
 public class Gustavomod
 {
     public static final String MODID = "gustavomod";
@@ -25,7 +29,7 @@ public class Gustavomod
     @EventHandler
     public void init(FMLInitializationEvent event)
     {
-        // some example code
+        logger.info("Gustavo Mod iniciado!");
         logger.info("DIRT BLOCK >> {}", Blocks.DIRT.getRegistryName());
     }
 }
