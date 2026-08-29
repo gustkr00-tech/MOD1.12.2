@@ -13,7 +13,7 @@ public class ModItems
 {
     public static final Item RUBI = new Item()
             .setRegistryName(new ResourceLocation(Gustavomod.MODID, "rubi"))
-            .setUnlocalizedName("rubi")
+            .setUnlocalizedName(Gustavomod.MODID + ".rubi")
             .setCreativeTab(CreativeTabs.MATERIALS);
 
     @SubscribeEvent

@@ -17,6 +17,11 @@ group = 'net.gustavo.gustavomod'
 archivesBaseName = 'gustavomod'
 
 sourceCompatibility = targetCompatibility = compileJava.sourceCompatibility = compileJava.targetCompatibility = '1.8'
+sourceSets {
+    main {
+        output.resourcesDir = output.classesDir
+    }
+}
 minecraft {
     // The mappings can be changed at any time, and must be in the following format.
     // snapshot_YYYYMMDD   Snapshot are built nightly.
